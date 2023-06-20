@@ -1,4 +1,1436 @@
 Welcome to the APC_2022_2023_T3_PROJMAN_SS201_SF201_G08_SPP wiki!
-
 = Project Title =
 <b><font size="5"><p style="text-align:center">SMARTBOOKS: Optimizing Book and eBook Acquisition and Utilization in Asia Pacific College Library</p></font></b>
+
+= Project Members =
+== Project Professor ==
+
+<table border="1" width="70%" align="center">
+	<tr>
+		<td bgcolor="lightblue"><p style="text-align:center;">NAME</p></td>
+<td bgcolor="lightblue"><p style="text-align:center;">POSITION</p></td>
+		<td bgcolor="lightblue"><p style="text-align:center;">EMAIL</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Jose Eugenio Quesada</p></td>
+<td><p style="text-align:center;">PROJMAN Professor</p></td>
+                <td><p style="text-align:center;">jlquesada@apc.edu.ph</p></td>
+	</tr>
+</table>
+
+== Project Adviser == 
+
+<table border="1" width="70%" align="center">
+	<tr>
+		<td bgcolor="lightblue"><p style="text-align:center;">NAME</p></td>
+<td bgcolor="lightblue"><p style="text-align:center;">POSITION</p></td>
+		<td bgcolor="lightblue"><p style="text-align:center;">EMAIL</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Jayvee Cabardo</p></td>
+<td><p style="text-align:center;">PROJMAN Adviser</p></td>
+		<td><p style="text-align:center;">jayveec@apc.edu.ph</p></td>
+	</tr>
+</table>
+
+== Project Team ==
+
+<table border="1" width="70%" align="center">
+	<tr>
+		<td bgcolor="lightblue"><p style="text-align:center;">NAME</p></td>
+		<td bgcolor="lightblue"><p style="text-align:center;">EMAIL</p></td>
+	</tr>
+	<tr>
+		<td><p style="text-align:center;">Sim Paul N. Palacio</p></td>
+		<td><p style="text-align:center;">snpalacio@student.apc.edu.ph</p></td>
+	</tr>
+
+</table>
+<br />
+
+= Company Profile =
+<p> Asia Pacific College Library established a vision to provide a holistic learning experience to its students, the library plays a crucial role in supporting the academic endeavors of the college. With a vast collection of books, scholarly journals, and digital resources, the library serves as a hub of knowledge and research for students, faculty, and staff. </p>
+
+<p> The Asia Pacific College Library is embracing technological advancements by adopting SmartBooks, an innovative solution for optimizing book and eBook acquisition and utilization. This decision reflects the library's commitment to providing cutting-edge resources and services to enhance the learning experience. SmartBooks revolutionizes how students access educational materials by offering features like usage pattern analysis and personalized recommendations. By analyzing students' reading habits and preferences, the library can improve collection development strategies and provide a seamless digital reading experience. The adoption of SmartBooks aligns with the library's mission to create a dynamic learning environment and ensure students have access to relevant and engaging educational resources. </p>
+
+= Business Case =
+
+== Executive Summary ==
+
+<p> The purpose of this business case is to optimize the book and eBook acquisition process for APC by making informed decisions about which materials to purchase for student use. The project addresses the challenges of limited resources and the cost associated with acquiring books/ebooks. By analyzing usage patterns and incorporating reliable reviews, APC aims to maximize the value of its budget while providing students with high-quality, relevant resources. The project's objectives include improving cost efficiency, leveraging data for decision-making, and optimizing resource allocation. By achieving these objectives, APC can enhance the learning experience, support academic success, and ensure the effective utilization of resources within the APC community. </p>
+
+== Issue ==
+
+<p> The primary issue being addressed by the Smartbooks project is the need for APC to optimize its book and eBook acquisition process. The project aims to address the challenge of efficiently determining which books and eBooks to purchase for student use while considering the associated costs involved in acquiring these materials. By implementing the Smartbooks project, APC seeks to enhance the decision-making process and ensure that the library invests in the most relevant and beneficial resources for its students. </p>
+
+== Anticipated Outcomes ==
+
+<p> The Smartbooks project aims to achieve several outcomes for APC and its students. It seeks to optimize costs by making informed decisions about which books and eBooks to acquire, ensuring the best value for money. Additionally, the project aims to improve student access to relevant resources and enhance the overall learning experience. By leveraging data and feedback, the project enables better decision making and efficient allocation of library resources. </p>
+
+== Recommendation ==
+
+<p> The proposed project, SmartBooks, aims to optimize book and ebook acquisition and utilization in the Asia Pacific College Library, addressing the current challenges and improving resource management. The manual process for library book management has resulted in low resource utilization, which necessitates a more efficient approach. By implementing an automated library management system, tracking usage patterns, and identifying popular titles. This system will enhance overall library management and resource availability. </p> 
+
+<p> To achieve these outcomes, the project will follow a phased approach, including activities such as identifying relevant library materials, designing, and implementing the automated library management system, providing employee training, and conducting comprehensive evaluation. The project is expected to be completed within six months, with a budget of ₱350,000 allocated for the library management system, employee training, and necessary hardware and software upgrades. Success will be measured based on the achievement of project objectives and stakeholder satisfaction. </p>
+
+== Justification ==
+
+<p> In order to improve the organization's low utilization of library resources, the suggested SmartBooks initiative should be put into action. It was chosen over the other options because it offers a cost-effective solution that will increase employees' access to and availability of resources, resulting in increased production and efficiency. Without putting the initiative into action, the organization will continue to have low library book utilization, which will have a negative effect on employee performance and obstruct the accomplishment of organizational objectives. Additionally, the organization can make a profit on the SmartBooks project because the potential financial gains outweigh the costs. </p> 
+
+== Business Case Analysis Team ==
+
+<p> The SmartBooks project team consists of key roles including the project sponsor, stakeholders, project manager, system developers, and data analyst. The project sponsor provides overall guidance and resources, while stakeholders contribute their input and requirements. The project manager ensures smooth operations, while system developers create the automated library SmartBooks system. The data analyst analyzes usage patterns and provides valuable insights. Together, this team ensures the successful implementation and analysis of the SmartBooks project. </p> 
+
+== Problem Definition ==
+<h3> Problem Statement </h3>
+
+<p> The Asia Pacific College Library faces challenges in acquiring and providing access to relevant books and eBooks that meet the needs of its students efficiently and cost-effectively. The current process of determining which materials to purchase lacks effectiveness and cost optimization. As a result, there is a need for an improved approach to identify and acquire books and eBooks that align with the students' requirements and maximize their usage. By addressing these challenges, the library can enhance its ability to serve the educational needs of students and faculty effectively. <p> 
+
+<h3> Organizational Impact </h3> 
+
+<p> The SmartBooks project is expected to have several organizational impacts on Asia Pacific College. These impacts include: </p>
+
+<ul> 
+
+<li> <b> Enhanced Resource Utilization: </b> By optimizing book and eBook acquisition, the project will lead to improved resource utilization within the college library. The identification of popular titles and tracking usage patterns will ensure that resources align with student and faculty needs, maximizing their utilization and reducing waste. </li>
+<li> <b> Cost Savings: </b> Through better resource management and optimized acquisition, the project will generate cost savings for the college. By investing in materials that are in high demand and avoiding unnecessary purchases, APC can allocate its budget more efficiently, resulting in reduced expenditures on books and eBooks. </li>
+<li> <b> Improved Learning Experience: </b> The SmartBooks project aims to provide students with access to relevant and engaging books and eBooks that complement their curriculum. This will enhance the overall learning experience, as students will have access to high-quality resources that support their studies, research, and academic success. </li>
+
+</ul>
+
+<h3> Technology Migration </h3>
+
+<p> The goal of the technology migration is to enable a more efficient library management system for optimized book and eBook acquisition at the Asia Pacific College Library. The technology migration for the SmartBooks project involves the following steps: </p>
+
+<ol> 
+
+<li> <b> Assess current technology: </b> Evaluate the existing technology infrastructure in the college library, including the library management system and associated hardware and software components, to understand the starting point for the migration process. </li> 
+<li> <b> Identify system requirements: </b> Determine the specific needs and functionalities required for the new automated library management system, considering factors such as user interface, book location and borrowing features, usage tracking, and reporting capabilities. </li> 
+<li> <b> Design and develop the new system: </b> Create a user-friendly interface and develop the automated library management system based on the identified requirements, ensuring that it aligns with the goals of the project and addresses the challenges faced by the library. </li> 
+<li> <b> Migrate data to the new system: </b> Transfer existing library data, such as book records, user information, and borrowing history, from the current system to the newly developed automated library management system, ensuring data integrity and accuracy during the migration process. </li>
+<li> <b> Test and ensure quality: </b> Conduct thorough testing of the new system to ensure its functionality, reliability, and compatibility with the existing technology infrastructure. Address any identified issues or bugs to ensure a high-quality end product. </li>
+<li> <b> Provide training and transition support: </b> Develop a comprehensive training plan to familiarize library staff with the new system and its features. Offer support during the transition period to ensure a smooth adoption of the automated library management system. </li>
+<li> <b> Implement and offer ongoing support: </b> Deploy the new system for operational use, ensuring that it meets the needs of the college library. Provide ongoing technical support and maintenance to address any issues, optimize system performance, and incorporate future enhancements as needed. </li>
+
+</ol>
+
+== Project Overview ==
+
+<p> The library at Asia Pacific College spends a lot of money each year buying books and ebooks for its users. The library staff struggles to make educated purchase selections due to a lack of information on these products' usage trends. The library may choose materials to buy more intelligently and save money by creating a system to track the consumption patterns of books and ebooks. This will also boost student happiness. </p>
+
+== Project Description ==
+
+<p> The SmartBooks project aims to optimize book and eBook acquisition and utilization in the Asia Pacific College Library. The project will improve the process of tracking books. This will enhance resource utilization, provide real-time usage data, and integrate reliable reviews for better book selection. The project involves phases like requirements gathering, system design, testing, training, and implementation. With active stakeholder involvement, the project aims to achieve outcomes such as efficient resource allocation, improved accessibility, enhanced learning experience, and cost savings. Overall, SmartBooks modernizes library management, aligns resources with student needs, and promotes effective learning and research. </p>
+
+== Goals and Objectives ==
+
+<p> These objectives align with Asia Pacific College's strategic plan to provide high-quality education to its students, foster a culture of innovation and continuous improvement, and manage resources effectively. By implementing a system to track the usage patterns of books and eBooks, the library can make data-driven decisions that support these goals and contribute to the overall success of the institution. </p> 
+
+<ol> 
+
+<li> <b> Optimize Book and eBook Acquisition: </b> The primary goal of the SmartBooks project is to optimize the process of acquiring books and eBooks for the Asia Pacific College Library. This involves improving the tracking and selection of books, ensuring that the resources align with student needs and interests. </li> 
+<li> <b> Integrate Reliable Reviews: </b> The SmartBooks project seeks to integrate reliable reviews into the book selection process. By leveraging reviews from trusted sources, such as integrating reviews from companies like Amazon, the project aims to improve the quality and relevance of the library's collection. </li> 
+<li> <b> Cost Savings: </b> The SmartBooks project aims to achieve cost savings by optimizing resource acquisition. By ensuring that the library invests in the most valuable and frequently used materials, the project aims to reduce unnecessary expenditures on books and eBooks. </li> 
+<li> <b> Efficient Resource Allocation: </b> The project aims to achieve efficient resource allocation by making data-driven decisions. By analyzing usage patterns and reliable reviews, the project will guide the allocation of resources towards the most beneficial books and eBooks for student use, reducing unnecessary expenses. </li> 
+
+</ol>
+
+== Project Performance ==
+
+<p> The performance of the SmartBooks project will be evaluated based on key performance indicators (KPIs) that measure its success in achieving the project goals and objectives. Here are some potential KPIs to assess the project performance: </p>
+
+<ul> 
+
+<li> <b> Resource Utilization: </b> Measure the increase in resource utilization by tracking the number of books and eBooks borrowed by students over time. This KPI will demonstrate the effectiveness of the project in optimizing resource utilization.  </li> 
+<li> <b> User Satisfaction: </b> Conduct surveys or gather feedback from students and library staff to assess their satisfaction with the SmartBooks system. This KPI will provide insights into the user experience and the perceived value of the project. </li> 
+<li> <b> Cost Savings: </b> Evaluate the actual cost savings achieved through optimized book and eBook acquisition. Compare the projected budget with the actual expenditure to measure the financial impact of the project. </li> 
+<li> <b> Stakeholder Engagement: </b> Assess the level of stakeholder engagement and collaboration throughout the project. This could include measuring stakeholder involvement, satisfaction, and their contribution to project success. </li> 
+<li> <b> System Performance: </b> Evaluate the performance of the automated library management system by monitoring system uptime, response time, and user satisfaction with the system's functionality and reliability. </li> 
+
+</ul>
+
+== Project Assumptions ==
+
+<p> By accepting these assumptions, all parties involved in the SmartBooks project can move forward with confidence in their validity and plan accordingly. The SmartBooks project operates under the following assumptions, which all parties acknowledge to be true and correct upon agreement and signature of this document: </p> 
+
+<ol> 
+
+<li> <b> Adequate Budget Allocation: </b> The library has allocated a sufficient budget to purchase additional books and eBooks based on the usage data. This ensures that the library can acquire materials that are in demand and align with student needs. </li> 
+<li> <b> Skilled Staff for Data Analysis: </b> The library staff possesses the necessary skills and training to analyze the usage data and make informed purchasing decisions. Their expertise allows for effective interpretation of data insights and selection of relevant materials for acquisition. </li> 
+<li> <b> Sufficient Storage Capacity: </b> The library has an adequate amount of storage space to accommodate the additional books and eBooks that will be acquired based on usage data. Sufficient storage ensures that the library can effectively manage and organize the expanded collection. </li> 
+<li> <b> Website Compatibility: </b> The library's website is capable of accommodating the additional data and features required to display usage patterns. This assumption implies that the website infrastructure and design can support the integration of usage data and provide a user-friendly interface for students and staff. </li> 
+<li> <b> Accuracy of Borrowing Information: </b> It is assumed that students will provide accurate information when borrowing books and eBooks. This assumption is crucial for ensuring the reliability and integrity of the usage data collected for analysis and decision-making. </li> 
+
+</ol> 
+
+== Project Constraints ==
+
+<p> By acknowledging and working within these constraints, the SmartBooks Utilization project ensures responsible budget management, timely completion, alignment with existing technology infrastructure, and optimal utilization of available staff resources. The SmartBooks Utilization project is subject to the following constraints: </p>
+
+<ol> 
+
+<li> <b> Budget: </b> The project must stay within the allocated budget, and any additional expenses require approval from the project sponsor. </li> 
+<li> <b> Time: </b> The project must be completed within the agreed-upon timeline, and any potential delays must be communicated to the project sponsor and stakeholders. </li> 
+<li> <b> Technology: </b> The project must utilize the existing library website platform, with any necessary upgrades approved by the IT department. </li> 
+<li> <b> Staffing: </b> The project must be carried out using the current library staff resources, without additional staffing allocation. </li> 
+
+</ol> 
+
+== Major Project Milestones ==
+
+<p> The primary project milestones and their anticipated completion dates are as follows: </p> 
+
+<ul>
+
+<li> <b> Usage Pattern Analysis Report: </b> This milestone is reached when the usage pattern analysis report is generated. The data analyst analyzes the usage patterns of books and eBooks within the library, identifying trends, popular titles, and utilization patterns. The report provides valuable insights that inform the decision-making process for book acquisition and resource allocation. </li>
+<li> <b> Software Development: </b> This milestone represents the successful integration of reliable reviews into the SmartBooks system. The project team establishes the necessary processes and interfaces to integrate trusted review sources, such as reviews from companies like Amazon. This integration ensures that reliable reviews are accessible and considered during the book selection process. </li>
+<li> <b> System Implementation: </b> The system is officially launched for use in the Asia Pacific College Library. All project deliverables, including the system, usage pattern analysis report, and reliable reviews integration, are in place and operational. </li>
+
+</ul> 
+
+== Strategic Alignment ==
+
+<p> The SmartBooks project aligns with the goals and priorities of Asia Pacific College (APC) by supporting resource optimization and data-driven decision making. The project ensures efficient allocation of resources by using data to select relevant and popular books, resulting in cost savings. Additionally, the project aligns with APC's commitment to data-driven decision making by tracking usage patterns and integrating reliable reviews. Overall, the SmartBooks project enhances the learning environment, aligns with APC's strategic direction, and improves the educational experience for students. </p>
+
+<h3> Cost Benefit Analysis </h3>
+
+<table>
+
+<tr>
+<th colspan="2"> Total Project Cost: ₱350,000 </th> 
+</tr>
+
+<tr>
+<td> Personnel Costs: <li> This includes the salaries and benefits of the project team members involved in the development, implementation, and maintenance of the automated library management system. </li> </td>
+<td> ₱150,000 </td>
+</tr>
+
+<tr>
+<td> Software: <li> This includes licensing fees and any customization or integration requirements. </li> </td>
+<td> ₱70,000</td>
+</tr>
+
+<tr>
+<td> Hardware and Infrastructure: <li> This includes the purchase of servers, computers, networking equipment, and any other hardware required for the implementation of the automated library management system. </li> </td>
+<td> ₱60,000 </td>
+</tr>
+
+<tr>
+<td> Training and Documentation: <li> This includes conducting training sessions for library staff on using the new system and creating user manuals and guides. </li> </td>
+<td> ₱35,000 </td>
+</tr>
+
+<tr>
+<td> Contingency Reserve: <li> It consists of 10% of the allocated budget, it is allocated to account for any unforeseen expenses or risks that may arise during the course of the project. </li> </td>
+<td> ₱35,000 </td>
+</tr>
+
+</table>
+
+== Alternative Analysis ==
+
+<ul>
+
+<li> <b> Status Quo - Do Nothing: </b> Maintaining the current manual system of data collection and book management at the Asia Pacific College Library. This alternative does not address the identified issues and lacks efficiency and productivity improvements. <b> Not selected. </b> </li>
+<li> <b> Purchase Additional Books and eBooks: </b> Buying more resources to expand the library's collection. This alternative may not effectively improve usage, access, and satisfaction. It can be costly and does not address underlying issues. <b> Not selected. </b> </li>
+<li> <b> Implement the SmartBooks Project: </b> Adopting the SmartBooks project to optimize book and eBook acquisition and utilization. This alternative addresses the identified issues, enhances resource access, improves the learning experience, and achieves cost savings through efficient allocation. <b> Selected. </b> </li>
+
+</ul>
+
+<p> The SmartBooks project is the chosen alternative as it comprehensively addresses the identified issues and aligns with the organization's objectives. </p> 
+
+== Approvals ==
+
+<p> The executive review board will evaluate and approve the business case for the SmartBooks initiative. Their role is to assess the project's feasibility, risks, and benefits before making a decision on its acceptance or rejection. The board members will carefully analyze how the project aligns with the organization's strategic goals and assess its potential impact on resources and finances based on the information presented in the business case. If the board approves the proposal, the project planning and execution will commence. However, if the proposal is rejected, the project will not proceed, and alternative solutions will be considered. </p>
+
+= Project Charter Plan =
+
+== Executive Summary == 
+
+<p> The SmartBooks project aims to optimize the book and ebook acquisition process for Asia Pacific College (APC) Library. The project's objectives include improving resource allocation, enhancing student satisfaction, and achieving cost savings. By analyzing usage patterns and integrating reliable reviews, the project aims to make informed decisions about which materials to purchase. The project involves implementing an automated tracking system, analyzing usage data, integrating reviews, providing real-time availability updates, and ensuring a user-friendly interface. The project must stay within the budget and be completed on time, utilizing existing staff and technology resources. The success of the project relies on adequate budget allocation, skilled staff for data analysis, sufficient storage capacity, compatible website infrastructure, and accurate borrowing information.  </p>
+
+<p> Moreover, the deliverables include a usage pattern analysis report, reliable reviews integration, and system implementation. The project follows a timeline with milestones for requirements analysis, system design, development, testing, deployment, maintenance, and support. The estimated budget for the project is ₱350,000. The project requires approval through a project proposal, budget approval, stakeholder buy-in, risk assessment and mitigation plan, resource allocation, project governance approval, and alignment with organizational strategy. The project manager, Sim Paul Palacio, is responsible for leading the project and ensuring its successful execution. </p>
+
+
+<h2> Project Purpose / Justification </h2> 
+<h3> Business Need / Case </h3>
+
+<p> Addressing these business needs through optimized book and eBook acquisition processes enables APC to operate efficiently, meet student expectations, allocate resources wisely, and support student achievement. </p>
+
+<ul>
+
+<li> <b> Cost Optimization: </b> APC needs to find a way to manage its budget effectively by purchasing books and eBooks that provide the most value for the money spent. By identifying the most relevant and frequently used materials, the library can prioritize its purchasing decisions and minimize unnecessary expenses. </li>
+<li> <b> Student Satisfaction: </b> It is crucial for APC to meet the needs and expectations of its students. By acquiring the right books and eBooks that align with students' interests and academic requirements, APC can enhance student satisfaction and engagement. This, in turn, contributes to a positive learning environment and supports students' educational goals. </li>
+<li> <b> Resource Allocation: </b> Limited resources necessitate careful allocation. APC needs to allocate its resources, including the library budget, efficiently to ensure that students have access to the necessary materials. By making informed decisions based on usage patterns and reliable reviews, APC can allocate its resources more effectively and ensure they are invested in the most beneficial resources for student use. </li>
+<li> <b> Academic Success: </b> The ultimate goal of APC is to facilitate academic success among its students. By providing access to appropriate books and eBooks that complement the curriculum, APC can enhance learning outcomes and support students in their academic pursuits. The right resources can aid students in conducting research, studying effectively, and expanding their knowledge, thereby contributing to their overall academic success. </li>
+
+</ul> 
+
+== Business Objectives ==
+
+<p> The purpose of this project is to optimize the book and eBook acquisition process for APC in order to make informed decisions about which materials to purchase for student use. By addressing the challenge of limited resources and the cost of buying books/eBooks, the project aims to ensure that APC invests in the most relevant and beneficial resources for its students. By identifying usage patterns and considering reliable reviews, the project seeks to maximize the value of the library's budget while providing students with access to high-quality materials that align with their needs and interests. Ultimately, the project aims to enhance the learning experience and support academic success within the APC community. </p>
+
+
+== Project Description ==
+
+<p> The SmartBooks project aims to optimize book and eBook acquisition and utilization in the Asia Pacific College Library. The project will improve the process of tracking books. This will enhance resource utilization, provide real-time usage data, and integrate reliable reviews for better book selection. The project involves phases like requirements gathering, system design, testing, training, and implementation. With active stakeholder involvement, the project aims to achieve outcomes such as efficient resource allocation, improved accessibility, enhanced learning experience, and cost savings. Overall, SmartBooks modernizes library management, aligns resources with student needs, and promotes effective learning and research. </p>
+
+== Project Objectives and Success Criteria ==
+
+<p> These objectives align with Asia Pacific College's strategic plan to provide high-quality education to its students, foster a culture of innovation and continuous improvement, and manage resources effectively. By implementing a system to track the usage patterns of books and ebooks, the library can make data-driven decisions that support these goals and contribute to the overall success of the institution. </p>
+ 
+<b> 1. Optimize Book and eBook Acquisition: </b> The primary goal of the SmartBooks project is to optimize the process of acquiring books and eBooks for the Asia Pacific College Library. This involves improving the tracking and selection of books, ensuring that the resources align with student needs and interests. 
+
+<ul>
+<b> Success criteria: </b>
+<li> Increase the percentage of books and eBooks acquired based on student needs and interests by 20% within one year. </li>
+<li> Decrease the percentage of unused or low-demand materials in the library's collection by 15% within six months. </li>
+</ul>
+
+<b> 2. Integrate Reliable Reviews: </b> The SmartBooks project seeks to integrate reliable reviews into the book selection process. By leveraging reviews from trusted sources, such as integrating reviews from companies like Amazon, the project aims to improve the quality and relevance of the library's collection.
+
+<ul>
+<b> Success criteria: </b> 
+<li> Incorporate reliable reviews from trusted sources for at least 80% of the new book acquisitions within three months. </li>
+<li> Improve the average rating of the library's collection based on user feedback by 0.5 points on a 5-point scale within six months. </li>
+</ul>
+
+
+<b> 3. Cost Savings: </b> The SmartBooks project aims to achieve cost savings by optimizing resource acquisition. By ensuring that the library invests in the most valuable and frequently used materials, the project aims to reduce unnecessary expenditures on books and eBooks.
+
+<ul>
+<b> Success criteria: </b> 
+<li> Reduce the overall expenditure on books and eBooks by 10% within one year, while maintaining or improving the quality and relevance of the collection. </li>
+</ul>
+
+<b> 4. Efficient Resource Allocation: </b> The project aims to achieve efficient resource allocation by making data-driven decisions. By analyzing usage patterns and reliable reviews, the project will guide the allocation of resources towards the most beneficial books and eBooks for student use, reducing unnecessary expenses. 
+
+<ul>
+<b> Success criteria: </b> 
+<li> Increase the percentage of resource allocation decisions based on data analysis and usage patterns by 30% within six months. </li>
+<li> Decrease the percentage of resource allocation for low-demand materials by 15% within one year. </li>
+</ul>
+
+<h3> Requirements </h3>
+
+<p> These high-level requirements will serve as guidelines for the project team to ensure that the SmartBooks Utilization project is completed successfully and meets the needs of the library and its users. </p>
+
+<ol>
+
+<li> <b> Automated Book Tracking: </b> Implement an automated system that tracks the availability, location, and borrowing history of books and eBooks in the library. This will enable efficient management and provide real-time information on resource utilization. </li>
+<li> <b> Usage Pattern Analysis: </b> Develop capabilities to analyze usage patterns of books and eBooks within the library. This includes tracking which materials are frequently borrowed and identifying popular titles to inform resource acquisition decisions. </li>
+<li> <b> Integration of Reliable Reviews: </b> Integrate a reliable review system, such as partnering with reputable sources like Amazon, to provide users with comprehensive and trustworthy feedback on books and eBooks. This will assist in informed decision-making during resource selection. </li>
+<li> <b> Real-Time Availability Updates: </b> Enable real-time updates on book availability, allowing users to check the availability status of books and eBooks online. This will prevent disappointment caused by unavailable resources and improve resource accessibility. </li>
+<li> <b> User-Friendly Interface: </b> Create an intuitive and user-friendly interface for both library staff and users to easily navigate and access the SmartBooks system. The interface should provide seamless searching, borrowing, and returning functionalities. </li>
+<li> <b> Data Security and Privacy: </b> Implement robust security measures to protect user data and ensure compliance with data privacy regulations. User information, borrowing history, and other sensitive data should be handled securely and protected from unauthorized access. </li>
+<li> <b> Training and Support: </b> Provide comprehensive training and ongoing support for library staff to effectively utilize and maintain the SmartBooks system. This includes training on system functionalities, data analysis techniques, and troubleshooting procedures. </li>
+<li> <b> Scalability and Future Expansion: </b> Design the SmartBooks system to be scalable and adaptable for future growth. Consider the potential expansion of the library's collection and user base, ensuring the system can accommodate increased volumes of books and users. </li>
+
+</ol> 
+
+<h3> Constraints </h3>
+
+<p> By acknowledging and working within these constraints, the SmartBooks Utilization project ensures responsible budget management, timely completion, alignment with existing technology infrastructure, and optimal utilization of available staff resources. The SmartBooks Utilization project is subject to the following constraints: </p>
+
+<ol> 
+
+<li> <b> Budget: </b> The project must stay within the allocated budget, and any additional expenses require approval from the project sponsor. </li> 
+<li> <b> Time: </b> The project must be completed within the agreed-upon timeline, and any potential delays must be communicated to the project sponsor and stakeholders. </li> 
+<li> <b> Technology: </b> The project must utilize the existing library website platform, with any necessary upgrades approved by the IT department. </li> 
+<li> <b> Staffing: </b> The project must be carried out using the current library staff resources, without additional staffing allocation. </li> 
+
+</ol> 
+
+<h3> Assumptions </h3>
+
+<p> By accepting these assumptions, all parties involved in the SmartBooks project can move forward with confidence in their validity and plan accordingly. The SmartBooks project operates under the following assumptions, which all parties acknowledge to be true and correct upon agreement and signature of this document: </p> 
+
+<ol> 
+
+<li> <b> Adequate Budget Allocation: </b> The library has allocated a sufficient budget to purchase additional books and eBooks based on the usage data. This ensures that the library can acquire materials that are in demand and align with student needs. </li> 
+<li> <b> Skilled Staff for Data Analysis: </b> The library staff possesses the necessary skills and training to analyze the usage data and make informed purchasing decisions. Their expertise allows for effective interpretation of data insights and selection of relevant materials for acquisition. </li> 
+<li> <b> Sufficient Storage Capacity: </b> The library has an adequate amount of storage space to accommodate the additional books and eBooks that will be acquired based on usage data. Sufficient storage ensures that the library can effectively manage and organize the expanded collection. </li> 
+<li> <b> Website Compatibility: </b> The library's website is capable of accommodating the additional data and features required to display usage patterns. This assumption implies that the website infrastructure and design can support the integration of usage data and provide a user-friendly interface for students and staff. </li> 
+<li> <b> Accuracy of Borrowing Information: </b> It is assumed that students will provide accurate information when borrowing books and eBooks. This assumption is crucial for ensuring the reliability and integrity of the usage data collected for analysis and decision-making. </li> 
+
+</ol> 
+
+
+<h3> Preliminary Scope Statements </h3>
+
+<p> The SmartBooks Utilization project aims to enhance book and ebook usage in the library at Asia Pacific College by implementing a data-driven system. This system will monitor usage patterns, provide recommendations for purchasing decisions, and improve overall resource management. The project scope includes the development and deployment of a software system that enables library personnel to gather data, identify high-demand materials, and make informed purchasing choices. Additionally, the project encompasses training library staff on system usage and integrating it seamlessly into existing library workflows. The project will be considered successfully completed when the system is implemented effectively, empowering the library to make efficient purchasing decisions based on usage data. </p>
+
+== Risks ==
+
+<p> These high-level risks should be monitored and managed throughout the project to minimize their impact on the project's success. </p>
+
+<ul>
+
+<li> <b> Limited Availability: </b> Risk of certain books and eBooks being unavailable in the market. Mitigation: Conduct thorough research and establish partnerships with multiple suppliers. </li>
+<li> <b> Changing Needs and Trends: </b> Risk of the SmartBooks system not aligning with evolving user requirements. Mitigation: Regularly engage with stakeholders, monitor industry trends, and collect user feedback to adapt the system accordingly. </li>
+<li> <b> Budget Constraints: </b> Risk of budget limitations affecting system implementation and resource acquisition. Mitigation: Effective budget planning, cost estimation, and monitoring of expenses. Prioritize essential features and explore cost-effective alternatives. </li>
+<li> <b> Quality and Reliability of Reviews: </b> Risk of poor-quality or biased reviews impacting user trust and decision-making. Mitigation: Implement a thorough review vetting process, consider reputable sources, and enable user feedback on reviews. </li>
+</ul>
+
+== Project Deliverables ==
+
+<p> The following deliverables must be met upon the successful completion of the SmartBooks Project.  Any changes to these deliverables must be approved by the project sponsor. </p>
+
+<ol>
+
+<li> <b> Usage Pattern Analysis Report: </b> The milestone is achieved when the usage pattern analysis report is generated. The report analyzes book and eBook usage patterns in the library, identifying trends and popular titles. These insights inform decision-making for book acquisition and resource allocation. </li>
+<li> <b> Reliable Reviews Integration: </b> This milestone marks the successful integration of reliable reviews into the SmartBooks system. Trusted review sources, like Amazon, are integrated, ensuring access to reliable reviews during the book selection process. </li>
+<li> <b> Updated Collection Development Policy: </b> The policy will be updated to reflect the new system for tracking usage patterns of books and eBooks, ensuring that purchasing decisions align with the needs of the students and the college. </li>
+<li> <b> System Implementation: </b> The system has officially launched in the Asia Pacific College Library. All project deliverables, including the system, usage pattern analysis report, and reliable reviews integration, are in place and operational. </li> 
+
+</ol>
+
+== Summary Milestones Schedule ==
+
+<p> The project Summary Milestone Schedule is presented below.  As requirements are more clearly defined this schedule may be modified.  Any changes will be communicated through project status meetings by the project manager. </p>
+
+<table>
+
+<tr>
+<th colspan="2"> Summary Milestone Schedule – List key project milestones relative to project start.   </th>
+</tr>
+
+<tr> 
+<th> Project Milestone </th>
+<th> Target Date </th>
+</tr>
+
+<tr>
+<td> Requirements Analysis: 
+<li> Understand the needs and requirements of stakeholders. </li> 
+<li> Identify desired features and functionalities. </li> 
+<li> Define data requirements for tracking book usage and reviews. </li> 
+</td>
+<td> June 15 – June 30 </td>
+</tr>
+
+<tr>
+<td> System Design: 
+<li> Create a user-friendly interface and system architecture. </li> 
+<li> Design data models for tracking book usage and reviews.. </li> 
+<li> Define workflows for book acquisition and borrowing. </li> 
+</td>
+<td> July 1 – July 31 </td>
+</tr>
+
+<tr>
+<td> System Development & Testing: 
+<li> Develop the SmartBooks system. </li> 
+<li> Test the system for functionality and performance. </li> 
+<li> Fix any issues or bugs identified during testing. </li> 
+</td>
+<td>  August 1 – September 15 </td>
+</tr>
+
+<tr>
+<td> Training and Documentation: 
+<li> Provide training for library staff on using the system. </li> 
+<li> Create user guides and manuals for reference. </li> 
+<li> Develop system administration documentation. </li> 
+</td>
+<td> September 16 – September 30 </td>
+</tr>
+
+<tr>
+<td> Implementation and Deployment:
+<li> Roll out the system in phases or all at once. </li> 
+<li> Migrate existing book and eBook data to the system. </li> 
+<li> Test the system in the live environment. </li> 
+</td>
+<td> October 1 – October 15 </td>
+</tr>
+
+<tr>
+<td> Maintenance and Support:
+<li> Maintain and update the system regularly. </li> 
+<li> Provide technical support to address user queries.</li> 
+<li> Monitor system performance and security. </li> 
+</td>
+<td> October 16 – 30 </td>
+</tr>
+
+<tr>
+<td> Project Closure:
+<li> Review the success of the project. </li> 
+<li> Document project outcomes and lessons learned. </li> 
+<li> Archive project-related documents. </li> 
+</td>
+<td> November 3 </td>
+</tr>
+</table>
+
+== Summary Budget ==
+
+<p> A summary budget based on the expected expenses needed to successfully complete the project and planned cost components is shown in the table below. </p>
+
+<table>
+
+<tr>
+<th colspan="2"> Summary Budget – List component project costs </th>
+</tr>
+
+<tr> 
+<th> Project Component </th>
+<th> Component Cost </th>
+</tr>
+
+<tr>
+<td> Personnel Costs  </td>
+<td> ₱150,000 </td>
+</tr>
+
+<tr>
+<td> Software </td>
+<td> ₱70,000</td>
+</tr>
+
+<tr>
+<td> Hardware and Infrastructure </td>
+<td> ₱60,000 </td>
+</tr>
+
+<tr>
+<td> Training and Documentation  </td>
+<td> ₱35,000 </td>
+</tr>
+
+<tr>
+<td> Contingency Reserve  </td>
+<td> ₱35,000 </td>
+</tr>
+
+<tr>
+<td> Total Planned Costs  </td>
+<td> ₱350,000 </td>
+</tr>
+
+</table>
+
+== Project Approval Requirements ==
+
+<p> These approval requirements ensure that the project receives the necessary support, resources, and alignment with organizational goals to proceed successfully. The approval requirements for the SmartBooks Utilization project are as follows: </p>
+
+<ol>
+
+<li> Project Proposal: A detailed proposal outlining project objectives, scope, timeline, and estimated budget. </li>
+<li> Budget Approval: Securing approval for the project budget to obtain necessary funding. </li>
+<li> Stakeholder Buy-In: Gaining approval and support from key stakeholders involved in the project. </li>
+<li> Risk Assessment and Mitigation Plan: Conducting a risk assessment and obtaining approval for a plan to address potential risks. </li>
+<li> Resource Allocation: Approval for the allocation of required resources, such as personnel and equipment. </li>
+<li> Project Governance: Seeking approval from project governance bodies responsible for overseeing project execution.</li>
+<li> Alignment with Organizational Strategy: Demonstrating how the project aligns with the college's strategic goals and objectives. </li>
+
+</ol>
+
+== Project Manager ==
+
+<p>
+Name: Sim Paul Palacio
+</p>
+
+<p> Responsibility: The project manager is responsible for planning, executing, and monitoring the SmartBooks project. They lead the project team, communicate with stakeholders, manage risks, and ensure project objectives are met within the defined timeline and budget. </p>
+
+<p> Authority Level: The project manager has the authority to make decisions related to project execution, team management, and resource allocation. However, major decisions impacting project scope, budget, or timeline may require approval from the project sponsor or relevant stakeholders. The project manager collaborates closely with stakeholders to ensure alignment and obtain necessary approvals throughout the project. </p>
+
+= Stakeholder Management Strategy Plan =
+
+== Introduction ==
+
+<p> This document is a simple guide for managing stakeholders in the SmartBooks project. Effective stakeholder management is crucial for project success, as it ensures that the needs and expectations of key stakeholders are considered throughout the project. By engaging stakeholders and addressing their concerns, we can build strong relationships and increase support for the project. This document provides strategies for identifying and engaging stakeholders, emphasizing the importance of communication and collaboration to align project goals with stakeholder interests. By following these guidelines, we can create a positive stakeholder environment, enhance stakeholder satisfaction, and maximize the benefits of the SmartBooks project. </p>
+
+== Identify Stakeholders ==
+
+<p> To identify the key stakeholders for the SmartBooks project, we will conduct a stakeholder analysis to identify those who will be directly or indirectly affected. We will consult with the library staff, including librarians and support personnel, to gather their input on library operations. Involving student organizations and committees will allow us to incorporate the perspectives of students. Engaging with the project sponsor will help identify other stakeholders and align project goals with the college's objectives. Collaboration with different departments and any external vendors or developers involved will ensure that all relevant stakeholders are identified, and their input is considered throughout the project. </p>
+
+== Key Stakeholders ==
+
+<p> By focusing on the library staff, students, and project sponsor as key stakeholders, the SmartBooks project can prioritize their needs, involve them in the decision-making process, and ensure that the automated library management system effectively meets their requirements. </p>
+
+<ol> 
+<li> <b> Library Staff: </b> The library staff, including librarians and support personnel, are vital stakeholders in the project. They will be actively involved in using and managing the automated library management system on a daily basis. Their input and feedback during the requirement gathering, testing, and training phases are crucial for ensuring the system meets their needs and effectively streamlines their workflows. Involving the library staff throughout the project helps to gain their buy-in and ensures successful adoption and utilization of the system. </li>
+
+<li> <b> Students: </b> Students are the primary users of the library resources, and their needs and satisfaction are essential for the success of the SmartBooks project. Involving students during the requirement analysis phase and seeking their input on features, usability, and accessibility can help tailor the system to their needs. Their feedback on the system's functionality, ease of use, and availability of relevant resources should be actively sought during the testing and evaluation phases. Engaging students as stakeholders ensures that the system supports their learning and research activities effectively. </li>
+
+<li> <b> Project Sponsor (Mr. Jojo Castillio): </b> The project sponsor holds a critical role in the SmartBooks project. They provide the necessary support, resources, and funding to ensure the project's success. The project sponsor champions the project within the college administration, ensures alignment with the college's strategic objectives, and represents the interests of the stakeholders. Their involvement includes providing guidance, making key decisions, and overseeing the progress and outcomes of the project. Regular communication and collaboration with the project sponsor help in securing the necessary support and resources throughout the project lifecycle. </li>
+
+</ol> 
+
+== Stakeholder Analysis ==
+
+<p> The stakeholder analysis for the SmartBooks project identified the main individuals and groups who will be impacted by the project. Mr. Jojo Castillo, the project sponsor, plays a vital role in supporting and advocating for the project. The library staff, including librarians and support personnel, are important stakeholders who will actively use and manage the new system. Students are also key stakeholders who will benefit from the improved library resources. By involving Mr. Jojo Castillo, the library staff, and students, the project ensures their perspectives are considered, leading to effective communication and collaboration for project success. </p>
+
+= Scope Management Plan = 
+
+== Introduction ==
+
+<p> 
+The SmartBooks project takes a structured approach to manage its scope effectively. By closely collaborating with library staff, students, and the project sponsor, the project team ensures a clear understanding of requirements and priorities. They establish a process to evaluate and approve scope changes, regularly review deliverables, and monitor project activities to prevent scope creep. Engaging stakeholders throughout the project keeps them informed and involved. This approach ensures that the project stays on track, delivers the desired outcomes, and meets the needs of all stakeholders. </p> 
+
+== Scope Management Approach ==
+
+<p> The SmartBooks project will follow a clear and organized approach to manage its scope effectively. This involves defining and documenting the project's boundaries and objectives. The scope includes implementing an automated library management system to optimize book and eBook acquisition and utilization in the Asia Pacific College Library. </p> 
+
+<p> By following this approach, the SmartBooks project will stay on track, deliver the desired outcomes, and meet the needs of library staff, students, and the project sponsor. To manage the scope, the project team will: </p> 
+
+<ul> 
+
+<li> Work closely with library staff, students, and the project sponsor to understand their requirements and priorities. </li>
+<li> Establish a process for evaluating and approving changes to the project scope, ensuring they align with the project's goals. </li>
+<li> Regularly review and validate project deliverables to ensure they meet stakeholders' expectations. </li>
+<li> Monitor project activities to prevent scope creep and address any deviations promptly. </li>
+<li> Engage stakeholders throughout the project, seeking their input and keeping them informed of progress and potential changes. </li>
+
+</ul>
+
+== Roles and Responsibilities ==
+
+<p> These roles work together to achieve the goals of the SmartBooks project, ensuring stakeholder involvement, effective project management, system development, and insightful data analysis. </p>
+
+<ol>
+
+<li> <b> Stakeholders: </b> Stakeholders in the SmartBooks project have important roles and responsibilities. They provide input and feedback on project requirements, participate in decision-making, review and approve deliverables, ensure alignment with organizational goals, and provide necessary resources and support. </li>
+<li> <b> Project Manager: </b> The project manager oversees the entire project, defining objectives, creating plans, assigning tasks, monitoring progress, and addressing issues. They facilitate communication, ensure quality and timely delivery, and report project status to stakeholders. </li>
+<li> <b> System Developers: </b>  System developers design, develop, and implement the SmartBooks system. They understand requirements, code software components, conduct testing, collaborate with other team members, document processes, and provide support during implementation. </li>
+<li> <b> Data Analyst: </b> Other key persons involved in managing the scope of the project may include subject matter experts, quality assurance professionals, and change management specialists. Each of these roles should have clearly defined responsibilities within the scope management process.The data analyst analyzes and interprets data related to book usage, reviews, and metrics. They collect and analyze data, collaborate with stakeholders, generate reports and recommendations, ensure data quality, and assist in testing and validation. </li> 
+
+</ol> 
+
+== Scope Definition ==
+
+<p> The SmartBooks Utilization project aims to enhance book and ebook usage in the library at Asia Pacific College by implementing a data-driven system. This system will enable library personnel to monitor borrowing patterns, identify popular materials, and make informed purchasing decisions. The project scope includes the development and deployment of a software system, training for library staff members on its usage, and seamless integration into existing library workflows. The project's successful completion will be marked by the effective implementation of the system, empowering the library to make efficient and data-backed purchasing decisions. </p> 
+
+== Project Scope Statement ==
+
+<b> Product Scope Description: </b> 
+<p> The SmartBooks project aims to improve book and eBook usage in the library at Asia Pacific College and be cost efficient on gathering resources by understanding student usage patterns through a digital platform. This platform will provide an easy-to-use interface for library staff and students to access and manage resources effectively. Key features include real-time inventory tracking, book recommendations based on usage patterns, and integration with reliable review sources. The project scope involves developing the digital platform, providing user training and support, and integrating it with the existing library infrastructure. The goal is to enhance resource utilization, accessibility, and user experience for both staff and students. </p> 
+
+<b> Product Acceptance Criteria </b>
+<p> These criteria highlight the key goals of the SmartBooks project, such as successful system implementation, improved book access, positive user experience, and adequate support for staff. Meeting these criteria will ensure the project's success and acceptance by stakeholders. The project will be considered complete and accepted when the following criteria have been met: </p> 
+
+<ol> 
+
+<li> The automated library management system is implemented according to agreed-upon requirements. </li>
+<li> Accurate tracking of book usage and popular titles is achieved. </li> 
+<li> Users can easily retrieve and borrow books through the automated system. </li>
+<li> Positive feedback and satisfaction are received from library staff and students regarding system functionality and usability. </li>
+<li> Comprehensive training and documentation are provided to support staff in effectively using and managing the system. </li>
+
+</ol> 
+
+<h3> <b> Project Deliverables </b> </h3> 
+
+<b> Project Exclusions: </b> 
+
+<ul>
+
+<li> <b> Network Infrastructure Upgrades: </b> Any upgrades or modifications to the existing network infrastructure of the Asia Pacific College Library are not within the scope of the project. The project solely concentrates on optimizing book and eBook acquisition and utilization through the implementation of the automated system. </li> 
+<li> <b> Physical Library Space Renovations: </b> The project does not involve any renovations or modifications to the physical library space. While the system may help optimize resource utilization, the physical infrastructure and layout of the library are not part of the project scope.</li> 
+<li> <b> Extensive Customization of the System: </b> The project excludes extensive customization of the library system beyond the initially defined requirements. The focus is on delivering the core functionalities of usage pattern analysis, reliable reviews integration, and updated collection development policy. </li>
+
+</ul>
+
+<b> Project Constraints </b>
+
+<ol> 
+
+<li> <b> Budget: </b> The project must stay within the allocated budget, and any additional expenses require approval from the project sponsor. </li> 
+<li> <b> Time: </b> The project must be completed within the agreed-upon timeline, and any potential delays must be communicated to the project sponsor and stakeholders. </li> 
+<li> <b> Technology: </b> The project must utilize the existing library website platform, with any necessary upgrades approved by the IT department. </li> 
+<li> <b> Staffing: </b> The project must be carried out using the current library staff resources, without additional staffing allocation. </li> 
+
+</ol> 
+
+<p> <b> Project Assumptions </b> </p>
+
+<ol> 
+
+<li> <b> Adequate Budget Allocation: </b> The library has allocated a sufficient budget to purchase additional books and eBooks based on the usage data. This ensures that the library can acquire materials that are in demand and align with student needs. </li> 
+<li> <b> Skilled Staff for Data Analysis: </b> The library staff possesses the necessary skills and training to analyze the usage data and make informed purchasing decisions. Their expertise allows for effective interpretation of data insights and selection of relevant materials for acquisition. </li> 
+<li> <b> Sufficient Storage Capacity: </b> The library has an adequate amount of storage space to accommodate the additional books and eBooks that will be acquired based on usage data. Sufficient storage ensures that the library can effectively manage and organize the expanded collection. </li> 
+<li> <b> Website Compatibility: </b> The library's website is capable of accommodating the additional data and features required to display usage patterns. This assumption implies that the website infrastructure and design can support the integration of usage data and provide a user-friendly interface for students and staff. </li> 
+<li> <b> Accuracy of Borrowing Information: </b> It is assumed that students will provide accurate information when borrowing books and eBooks. This assumption is crucial for ensuring the reliability and integrity of the usage data collected for analysis and decision-making. </li> 
+
+</ol> 
+
+== Work Breakdown Structure == 
+
+<b> SmartBooks </b>
+
+# Requirement Analysis
+## Understand the needs and requirements of stakeholders.
+## Identify desired features and functionalities.
+## Define data requirements for tracking book usage and reviews.
+# System Design
+## Create a user-friendly interface and system architecture.
+## Design data models for tracking book usage and reviews.
+## Define workflows for book acquisition and borrowing.
+# Development and Testing
+## Develop the automated library management system.
+## Test the system for functionality and performance.
+## Fix any issues or bugs identified during testing.
+# Training and Documentation
+## Provide training for library staff on using the system.
+## Create user guides and manuals for reference.
+## Develop system administration documentation.
+#Implementation and Deployment:
+## Roll out the system in phases or all at once.
+## Migrate existing book and eBook data to the system.
+## Test the system in the live environment.
+# Maintenance and Support:
+## Maintain and update the system regularly.
+## Provide technical support to address user queries.
+## Monitor system performance and security.
+
+
+== Scope Verification ==
+
+<p> Scope verification is the process of reviewing and confirming that the SmartBooks project has achieved its goals and delivered all the planned outcomes. This involves:
+</p> 
+
+<ul>
+
+<li> <b> Reviewing Project Objectives:  </b>  The project team and stakeholders check if the project objectives, such as optimizing book acquisition, generating usage pattern reports, integrating reliable reviews, updating the collection development policy, and implementing the automated library management system, have been met. </li> 
+<li> <b> Assessing Deliverables: </b> The project team examines each completed deliverable, like the usage pattern report, reliable reviews integration, updated policy, and operational system. They compare these deliverables against the requirements to ensure they meet the intended scope and functionality. </li> 
+<li> <b> Scope Baseline: </b> The scope baseline will be used as a reference to ensure that all project deliverables are within the defined scope. Any changes to the scope will be documented and tracked against the baseline. </li> 
+<li> <b> Stakeholder Feedback: </b>  Library staff and students provide their input and feedback on the deliverables to assess their satisfaction and confirm that the outcomes meet their expectations and needs. </li> 
+<li> <b> Documenting Results: </b> The results of the scope verification process are documented, including any identified discrepancies or issues. This documentation serves as evidence that the project deliverables have been reviewed and confirmed to align with the defined scope. </li> 
+
+</ul> 
+
+== Scope Control ==
+
+<p> The Scope Control process will be used to monitor the status of the project's scope and ensure that it remains within the defined boundaries. The following tools and techniques will be used to control the scope of the Smartbooks project: </p> 
+
+<ul>
+
+<li> <b> Scope Baseline: </b> The Scope Baseline document will serve as a reference for measuring project performance and controlling changes to the project scope. The Scope Baseline will be updated as necessary to reflect changes in the project scope. </li> 
+<li> <b> Documentation: </b>  Keeping a record of approved scope changes, including the rationale behind the changes, their impact on the project, and any adjustments made to the project plan or deliverables as a result. </li> 
+<li> <b> Communication: </b> Regularly communicating scope changes, updates, and decisions to all relevant stakeholders. This ensures transparency and alignment among project team members and stakeholders regarding any modifications to the project scope. </li> 
+
+</ul>
+
+= Cost Management Plan = 
+
+== Introduction == 
+
+<p> The Cost Management Plan for the SmartBooks project aims to effectively manage project costs and ensure financial transparency. It includes key elements such as cost management responsibility, authority for budget changes, cost performance measurement, and reporting format. By implementing this plan, the project can optimize resource utilization, make informed decisions, and deliver within budgetary constraints. </p>
+
+== Cost Management Approach == 
+
+<p> The cost management approach for the SmartBooks project involves thorough cost estimation and budget development, followed by continuous monitoring and control of project expenses. This includes comparing actual costs to the budgeted amounts, implementing change management processes, effectively managing vendors and suppliers, and providing regular cost reports to stakeholders. By adopting this approach, the project aims to optimize resource utilization, control costs, and ensure financial transparency throughout the project lifecycle. </p>
+
+== Measuring Project Costs ==
+
+<ul> 
+
+<li> <b> Cost Tracking: </b> As the project progresses, actual costs are tracked and recorded for each activity and expense category. This involves collecting data on labor costs, materials, software licenses, training sessions, hardware purchases, and any other project-related expenditures. </li>
+<li> <b> Cost Analysis: </b> The tracked costs are analyzed and compared against the budgeted amounts and cost estimates. This analysis helps identify any variances or deviations from the planned costs and provides insights into the financial health of the project. </li>
+
+</ul>
+
+== Reporting Format ==
+
+<p> The cost performance report for the SmartBooks project provides a concise overview of the project's financial performance. It begins with a summary section that outlines the total budgeted cost, actual cost incurred to date, cost variance, and the cost performance index (CPI). These metrics offer insights into the project's adherence to the budget and its overall cost efficiency. The report then delves into a detailed cost breakdown, focusing on labor costs and procurement costs. It highlights the budgeted and actual figures for each category and calculates the variances. This breakdown enables a more granular understanding of the project's cost allocation and identifies areas where the actual costs differ from the initial budget. </p>
+
+<p> The report further includes a comprehensive cost analysis section, where major cost categories are examined in detail. This analysis identifies significant variances or deviations from the budgeted amounts and provides an explanation of the underlying factors contributing to these variances. Additionally, the report emphasizes any corrective actions taken or planned to address the identified variances. Lastly, the cost control measures implemented during the reporting period are summarized, showcasing the efforts made to manage costs effectively. The report evaluates the effectiveness of these measures and provides insights into the project's overall cost control strategies. By presenting a comprehensive view of cost management, the cost performance report assists stakeholders in understanding the financial health of the SmartBooks project and facilitates informed decision-making. </p>
+
+== Cost Variance Response Process == 
+
+<p> When a cost variance is detected in the SmartBooks project, a simple and streamlined response process is followed. First, the variance is analyzed by comparing the budgeted and actual costs. Then, the project team identifies the causes and assesses the impact on project objectives. Next, appropriate corrective actions are devised and implemented, which may involve budget adjustments, resource optimization, or cost-saving measures. Throughout the process, clear and regular communication with stakeholders ensures transparency and keeps everyone informed. This cost variance response process enables the project to maintain control over its finances and stay on track within the allocated budget. </p>
+
+== Cost Change Control Process ==
+
+<p> The cost change control process in the SmartBooks project follows a simple and systematic approach to manage changes to the project budget. When a change request related to project costs arises, the process ensures proper evaluation and decision-making. </p>
+
+<p> The first step is to document and assess the proposed cost change. The project team reviews the change request, including the reasons for the change and its potential impact on the budget. This evaluation helps in understanding the necessity and feasibility of the proposed cost change. Next, the change request is reviewed by the relevant stakeholders, such as the project sponsor, project manager, and finance department. They collectively analyze the potential implications of the cost change on the project's objectives, timeline, and overall financial resources. </p>
+
+<p> Based on the evaluation and stakeholder input, a decision is made regarding the approval or rejection of the cost change request. If approved, the necessary adjustments are made to the project budget, considering the revised cost estimates and resource allocations. Throughout the process, proper documentation and communication are maintained to ensure transparency and accountability. All stakeholders involved are informed of the decision and any subsequent actions taken. </p>
+
+== Project Budget ==
+
+<table> 
+
+<tr>
+<th colspan="2"> Summary of Cost Performance </th>
+</tr>
+
+<tr>
+<td> Total Budgeted Costs: </td>
+<td> ₱350,000 </td>
+</tr>
+
+<tr>
+<td> Total Actual Costs: </td>
+<td> ₱268,117 </td>
+</tr>
+
+<tr>
+<td> Cost Variance: </td>
+<td> ₱81,883 </td>
+</tr>
+
+</table>
+
+<b> Cost Breakdown </b>
+
+<table> 
+
+<tr>
+<th colspan="2"> A. Labor Costs </th>
+</tr>
+
+<tr>
+<td> Total Budgeted Costs: </td>
+<td> ₱150,000 </td>
+</tr>
+
+<tr>
+<td> Total Actual Costs: </td>
+<td> ₱125,325 </td>
+</tr>
+
+<tr>
+<td> Cost Variance: </td>
+<td> ₱24,675 </td>
+</tr>
+
+<tr>
+<th colspan="2"> B. Procurement Costs </th>
+</tr>
+
+<tr>
+<td> Total Budgeted Costs: </td>
+<td> ₱200,000</td>
+</tr>
+
+<tr>
+<td> Total Actual Costs: </td>
+<td> ₱142,792 </td>
+</tr>
+
+<tr>
+<td> Cost Variance: </td>
+<td> ₱57,208 </td>
+</tr>
+
+</table>
+
+<b> Cost Analysis </b>
+<b> Labor Cost Breakdwon </b>
+<table> 
+
+<tr>
+<th> Roles </th> 
+<th> Rate </th> 
+<th> Hours </th> 
+<th>  Total </th> 
+</tr>
+
+<tr>
+<td> Project Manger </td>
+<td> 75 </td>
+<td> 256 </td>
+<td> ₱19,200 </td>
+</tr>
+
+<tr>
+<td> System Developer </td>
+<td> 75 </td>
+<td> 727 </td>
+<td> ₱54,525 </td>
+</tr>
+
+<tr>
+<td> Data Analyst </td>
+<td> 75 </td>
+<td> 688 </td>
+<td> ₱51,600 </td>
+</tr>
+
+<tr>
+<td> Total </td>
+<td> 75 </td>
+<td> 1671 </td>
+<td> ₱125,325 </td>
+</tr>
+
+</table>
+
+<b> Procurement Cost Breakdwon </b>
+<table> 
+
+<tr>
+<th> Budget </th> 
+<th> Phase </th> 
+<th> Costs </th> 
+<th>  Total </th> 
+</tr>
+
+<tr>
+<td> Software Budget: 65,000 PHP </td> 
+
+<td> 
+<ul> 
+<li> System Design </li>
+<li> Development and Testing </li>
+<li> Maintenance and Support </li>
+</ul> 
+</td>
+
+<td> 
+<ul> 
+<li> Webflow: ₱880 </li>
+<li> Zoho Creator: ₱2,200  </li>
+<li> ClickUp: ₱1,320  </li>
+<li> GitHub: ₱660  </li>
+<li> SQL: ₱16,060 </li>
+<li> 15% of Budget to Maintenance and Support </li>
+</ul> 
+</td>
+
+<td> ₱51,360 </td>
+
+</tr>
+
+<tr>
+<td> Hardware Budget: 65,000 PHP </td> 
+
+<td> 
+<ul> 
+<li> Development and Testing </li>
+</ul> 
+</td>
+
+<td> 
+<ul> 
+<li> NAS Server: ₱16,500 </li>
+<li> Barcode Scanner: ₱3945  </li>
+<li> ClickUp: ₱1,320 </li>
+<li> CCS RFID Sticker Label: ₱150 </li>
+<li> Hard Drive: ₱845 </li>
+</ul> 
+</td>
+
+<td> ₱21,440 </td>
+</tr>
+
+<tr>
+<td> Training and Documentation Budget: ₱35,000 </td> 
+<td> 
+<ul> 
+<li> Training and Documentation </li>
+</ul> 
+</td>
+
+<td> 
+<ul> 
+<li> Training Materials: ₱3,500 </li>
+<li> Divided by the number of trainees (4): ₱7,875  </li>
+</ul> 
+</td>
+
+<td> ₱35,000 </td>
+</tr>
+
+<tr>
+<td> Contingency Budget: ₱35,000  </td> 
+<td> 
+<ul> 
+<li> Requirement Analysis </li>
+<li> System Design </li>
+<li> Development and Testing </li>
+<li> Training and Documentation </li>
+<li> Implementation and Deployment </li>
+<li> Maintenance and Support </li>
+</ul> 
+</td>
+
+<td> 
+<ul> 
+<li> ₱1944 Per Each Task</li>
+</ul> 
+</td>
+
+<td> ₱34,992 </td>
+</tr>
+
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> ₱142,792 </td>
+</tr>
+
+</table>
+
+<b> Labor Costs </b>
+<p> The actual labor costs for the project were lower than the budgeted amount, resulting in a favorable variance. This can be attributed to efficient resource allocation and effective time management. The project team completed tasks within the planned effort, leading to cost savings. No corrective actions were needed as the labor costs were well managed. </p>
+
+<b> Procurement Costs </b>
+<p> The actual procurement costs for software and hardware were lower than the budgeted amount, resulting in a favorable variance. This was achieved through thorough vendor evaluation. The project team conducted extensive market research and obtained competitive pricing, contributing to cost savings. No corrective actions were required as the procurement costs were well controlled. </p>
+
+<p> Overall, the SmartBooks project demonstrated effective cost management with favorable variances in both labor and procurement costs. The project team's efficient resource allocation, time management, and cost control measures contributed to the cost savings. No specific corrective actions were needed as the project remained within budget. The remaining budget can be allocated for other project needs or kept as contingency reserves for unforeseen expenses. </p>
+
+= Schedule Management Plan = 
+
+== Introduction == 
+<p> The Schedule Management Plan, which acts as a road map for successfully managing and controlling the project schedule, is an essential part of the SmartBooks project. This plan includes the methods, strategies, and duties required to create, maintain, and manage the project's schedule from the beginning to the end. The timely delivery of project milestones, the coordination of activities, and the allocation of resources depend on effective schedule management. </p>
+
+<p> This plan's goal is to offer a thorough framework for controlling the project schedule and making sure that it stays in line with the project's goals, limitations, and available resources. It defines standards for schedule development, checkpoints, and protocols for dealing with schedule modifications or variations. This strategy will enable the project team to manage time more effectively, improve stakeholder cooperation, and actively reduce schedule risks. </p>
+
+<p> Lastly, the schedule management strategy, schedule control, schedule change management, and threshold restrictions are only a few of the topics covered by the schedule management plan. It also describes the duties and functions of important project team members engaged in schedule management operations. Throughout the project's lifespan, this plan intends to promote effective communication, stakeholder participation, and collaboration. This will ensure that the SmartBooks project is delivered successfully and within the established time restrictions. </p>
+
+== Schedule Management Approach == 
+
+<p> The schedule management approach for the SmartBooks project will follow a structured and collaborative process to ensure effective schedule development and management. The project team will utilize a project management software tool, such as Microsoft Project, to create and maintain the project schedule. This tool will enable the team to efficiently track and update project tasks, dependencies, and milestones. </p>
+
+<p> In addition, development process will involve close collaboration among key stakeholders, including the project manager, project team members, and relevant stakeholders from the Asia Pacific College Library. The project manager will be responsible for overseeing the schedule development process and ensuring that it aligns with the project objectives and constraints. </p>
+
+<p> Then it will contain milestones to denote important project events, deliverables, and decision points. The project team will be able to keep on track by using these milestones as crucial markers of progress. To make sure that the timeline is reasonable, attainable, and in line with stakeholders' expectations, regular contact and coordination will be maintained. </p>
+
+<p> Roles and responsibilities for schedule development will be clearly defined. The project manager will oversee the overall schedule development process, including task assignment, sequencing, and duration estimation. Project team members will be responsible for providing accurate and timely updates on task progress, dependencies, and any potential schedule impacts. The project manager will also collaborate with stakeholders to validate and finalize the schedule, ensuring that it reflects their requirements and constraints. </p>
+
+== Schedule Control == 
+
+<p> The SmartBooks project's schedule will be thoroughly watched and managed the entire time to guarantee that all activities and milestones are finished on time. The following procedures and methods will be used to effectively control the schedule: </p>
+
+<ul> 
+<li> <b> Schedule Updates and Reviews: </b>  The project schedule will be regularly updated to reflect actual progress and any changes or adjustments to the project plan. Updates will be performed on a weekly basis to capture the latest status of tasks, milestones, and dependencies. Additionally, comprehensive schedule reviews will be conducted at key project milestones to assess the overall progress and identify any potential deviations from the planned schedule. </li>
+<li> <b> Communication and Reporting: </b> Clear and concise communication channels will be established to share schedule updates, progress reports, and any schedule-related information with relevant stakeholders. The project manager will be responsible for providing regular updates to the project team, key stakeholders, and management. Progress reports will include information on completed tasks, upcoming milestones, critical path analysis, and any schedule variances or risks. </li>
+<li> <b> Roles and Responsibilities: </b> The project manager will have overall responsibility for schedule control, including monitoring and tracking project progress against the schedule. The project team members will be responsible for providing accurate and timely updates on task completion and any potential delays or issues that may impact the schedule. Key stakeholders will be actively engaged in reviewing and approving schedule changes, as well as providing input on any necessary adjustments to maintain project timelines. </li>
+<li> <b> Schedule Change Control: </b> Any changes to the project schedule will follow the established change control process. This process will involve evaluating the impact of proposed changes on the schedule, including resource availability, dependencies, and overall project objectives. Changes will be assessed for their feasibility, and appropriate approval and documentation will be obtained before implementing any modifications to the schedule. </li>
+</ul>
+
+== Schedule Changes and Thresholds == 
+
+<p> To maintain control over the project schedule and ensure alignment with the project objectives, the SmartBooks project establishes schedule changes and thresholds. The following guidelines and thresholds will be implemented: </p>
+
+<ul> 
+<li> <b> Boundary Conditions: </b> The project sponsor, in collaboration with the project manager, will define the initial schedule parameters and boundary conditions. These boundary conditions serve as the baseline for the project's schedule and represent the expected timeline for project completion. Any changes to the schedule that exceed these boundary conditions must go through a formal change control process. </li>
+<li> <b> Change Threshold: </b> The project has established a change threshold of 10% for schedule changes. This means that any proposed schedule change that exceeds a 10% deviation from the baseline schedule will require a schedule change request to be submitted. The project sponsor will review and approve schedule change requests based on their impact, feasibility, and alignment with project objectives. </li>
+<li> <b> Schedule Change Request: </b> When a schedule change is anticipated or required, the project team member responsible for the task or activity must submit a schedule change request. This request should include details such as the reason for the change, the proposed adjustments to the schedule, the potential impact on other tasks or milestones, and any necessary supporting documentation. </li>
+<li> <b> Schedule Change Approval: </b> The project sponsor will evaluate each schedule change request based on its merits and alignment with the project objectives. The approval decision will consider factors such as the overall impact on project timelines, resource availability, budget implications, and potential risks. Only approved schedule changes will be implemented. </li>
+</ul>
+
+<p> Please note that the specific threshold and change management process can be tailored according to the project's requirements and in consultation with relevant stakeholders and project sponsors. </p>
+
+== Scope Change ==
+
+<p> The project timetable may be affected by approved modifications to the project's scope and may need to be adjusted. Modifications to the project's scope may result in the addition of deliverables, specifications, or other elements that were not initially planned for in the baseline timeline. The project manager and team must carefully assess the impact of such changes on the schedule and its resources as the project moves forward. </p> 
+
+<ul> 
+<li> <b> Evaluation of Scope Change: </b> When a scope change is proposed or approved, the project manager will assess its potential impact on the project schedule. This evaluation will consider factors such as the added work effort, resources required, dependencies with existing tasks, and overall schedule feasibility. </li>
+
+<li> <b> Schedule Impact Analysis: </b> The project team, in collaboration with relevant stakeholders, will conduct a comprehensive analysis to determine how the scope change will affect the project schedule. This analysis will include assessing the duration, sequencing, and resource allocation for the impacted tasks or deliverables. </li>
+
+<li> <b> Re-baselining Schedule: </b> If the approved scope change significantly impacts the project schedule, it may be necessary to re-baseline the schedule. Re-baselining involves updating the project's baseline schedule to reflect the revised scope and associated timeline. This ensures that the project remains aligned with the updated objectives and requirements. </li>
+
+<li> <b> Communication and Stakeholder Engagement: </b> Throughout the scope change process, effective communication with stakeholders is crucial. The project manager will keep stakeholders informed about the proposed scope changes, their impact on the schedule, and any adjustments made to the baseline schedule. Stakeholder engagement will help manage expectations and ensure alignment with the project's objectives. </li>
+</ul>
+
+<p> Please note that the scope change process and its integration with the project schedule may vary based on the specific requirements and dynamics of the SmartBooks project. </p> 
+
+= Work Breakdown Structure = 
+
+== Introduction == 
+
+<p> The Work Breakdown Structure (WBS) is a hierarchical breakdown of the project's deliverables and work activities that provides a framework for organizing and managing the project. For the SmartBooks project, which aims to optimize book and eBook acquisition and utilization in Asia Pacific College Library, the WBS is a critical component that helps to ensure the project is completed on time, within budget, and meets the requirements of stakeholders. The WBS identifies all the necessary tasks, resources, and dependencies required to complete the project successfully, allowing for efficient planning and management of the project from start to finish. </p> 
+
+== Hierarchical Structure == 
+
+<table> 
+
+<tr> 
+<th> Level </th>
+<th> WBS Code </th>
+<th> Element Name </th>
+</tr>
+
+<tr> 
+<td> 1 </td>
+<td> 0. </td>
+<td> SmartBooks Utilization in Asia Pacific College Library </td>
+</tr>
+
+<tr> 
+<td> 2 </td>
+<td> 1. </td>
+<td> Requirements Analysis </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 1.1</td>
+<td> Understand the needs and requirements of stakeholders.s </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 1.2 </td>
+<td> Identify desired features and functionalities. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 1.3 </td>
+<td> Define data requirements for tracking book usage and reviews. </td>
+</tr>
+
+
+<tr> 
+<td> 2 </td>
+<td> 2. </td>
+<td> System Design </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 2.1 </td>
+<td> Create a user-friendly interface and system architecture. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 2.2 </td>
+<td> Design data models for tracking book usage and reviews. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 2.3 </td>
+<td> Define workflows for book acquisition and borrowing. </td>
+</tr>
+
+
+<tr> 
+<td> 2 </td>
+<td> 3. </td>
+<td> Development and Testing </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 3.1 </td>
+<td> Develop the SmartBooks system. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 3.2 </td>
+<td> Test the system for functionality and performance. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 3.3 </td>
+<td> Fix any issues or bugs identified during testing. </td>
+</tr>
+
+<tr> 
+<td> 2 </td>
+<td> 4.  </td>
+<td> Training and Documentation </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 4.1 </td>
+<td> Provide training for library staff on using the system. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 4.2 </td>
+<td> Create user guides and manuals for reference. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 4.3 </td>
+<td> Develop system administration documentation. </td>
+</tr>
+
+<tr> 
+<td> 2 </td>
+<td> 5. </td>
+<td> Deployment and Implementation </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 5.1 </td>
+<td> Roll out the system in phases or all at once. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 5.2 </td>
+<td> Migrate existing books and eBook data to the system. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 5.3 </td>
+<td> Test the system in the live environment. </td>
+</tr>
+
+
+<tr> 
+<td> 2 </td>
+<td> 6. </td>
+<td> Maintenance and Support </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 6.1 </td>
+<td> Maintain and update the system regularly. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 6.2 </td>
+<td> Provide technical support to address user queries. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 6.3 </td>
+<td> Monitor system performance and security. </td>
+</tr>
+
+</table>
+
+== Tree Structure View == 
+
+<b> SmartBooks </b>
+
+# Requirement Analysis
+## Understand the needs and requirements of stakeholders.
+## Identify desired features and functionalities.
+## Define data requirements for tracking book usage and reviews.
+# System Design
+## Create a user-friendly interface and system architecture.
+## Design data models for tracking book usage and reviews.
+## Define workflows for book acquisition and borrowing.
+# Development and Testing
+## Develop the automated library management system.
+## Test the system for functionality and performance.
+## Fix any issues or bugs identified during testing.
+# Training and Documentation
+## Provide training for library staff on using the system.
+## Create user guides and manuals for reference.
+## Develop system administration documentation.
+#Implementation and Deployment:
+## Roll out the system in phases or all at once.
+## Migrate existing book and eBook data to the system.
+## Test the system in the live environment.
+# Maintenance and Support:
+## Maintain and update the system regularly.
+## Provide technical support to address user queries.
+## Monitor system performance and security.
+
+== WBS Dictionary ==
+
+<table> 
+
+<tr> 
+<th> Level </th>
+<th> WBS Code </th>
+<th> Element Name </th>
+<th> Definition </th>
+</tr>
+
+<tr> 
+<td> 1 </td>
+<td> 0. </td>
+<td> SmartBooks Utilization in Asia Pacific College Library </td>
+<td> SmartBooks is a digital platform that utilizes data analytics and visualization to provide insights into patterns and trends in student usage of a library's resources. Its purpose is to optimize the library's operations and enhance the user experience. </td>
+</tr>
+
+<tr> 
+<td> 2 </td>
+<td> 1. </td>
+<td> Requirements Analysis </td>
+<td> Requirement analysis is the process of comprehensively understanding and documenting the needs, expectations, and specifications of a project to ensure successful planning and execution. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 1.1</td>
+<td> Understand the needs and requirements of stakeholders. </td>
+<td> Gain a clear understanding of what stakeholders want and require. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 1.2 </td>
+<td> Identify desired features and functionalities. </td>
+<td> Determine the specific characteristics and capabilities desired for the project. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 1.3 </td>
+<td> Define data requirements for tracking book usage and reviews. </td>
+<td> Clearly outline the necessary information and data for tracking book usage and reviews. </td>
+</tr>
+
+
+<tr> 
+<td> 2 </td>
+<td> 2. </td>
+<td> System Design </td>
+<td> The process of creating a detailed plan and blueprint that outlines the architecture, components, and functionalities of a system to meet specified requirements. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 2.1 </td>
+<td> Create a user-friendly interface and system architecture. </td>
+<td> Create a system that is easy to use and has a well-designed layout. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 2.2 </td>
+<td> Design data models for tracking book usage and reviews. </td>
+<td> Develop structures to track how books are used and collect reviews from users. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 2.3 </td>
+<td> Define workflows for book acquisition and borrowing. </td>
+<td> Define streamlined processes for acquiring new books and managing borrowing transactions in the library. </td>
+</tr>
+
+
+<tr> 
+<td> 2 </td>
+<td> 3. </td>
+<td> Development and Testing </td>
+<td> The combined process of creating and building the SmartBooks system and evaluating its functionality and performance to ensure it meets the specified requirements and works as intended. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 3.1 </td>
+<td> Develop the SmartBooks system. </td>
+<td> Build the SmartBooks system for better book and eBook management in the college library. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 3.2 </td>
+<td> Test the system for functionality and performance. </td>
+<td> Conduct thorough testing to ensure the system works properly and performs well. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 3.3 </td>
+<td> Fix any issues or bugs identified during testing. </td>
+<td> Address and resolve any problems or bugs found during testing to improve the system's functionality and user experience. </td>
+</tr>
+
+<tr> 
+<td> 2 </td>
+<td> 4.  </td>
+<td> Training and Documentation </td>
+<td> The comprehensive process of providing structured instruction, practice, and creating written or visual materials to educate and guide individuals in effectively using a system or technology. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 4.1 </td>
+<td> Provide training for library staff on using the system. </td>
+<td> Provide training sessions for library staff to learn how to use the system effectively. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 4.2 </td>
+<td> Create user guides and manuals for reference. </td>
+<td> Develop easy-to-follow guides and manuals for users to reference when using the system. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 4.3 </td>
+<td> Develop system administration documentation. </td>
+<td> Create documentation outlining the procedures and guidelines for system management and maintenance. </td>
+</tr>
+
+<tr> 
+<td> 2 </td>
+<td> 5. </td>
+<td> Deployment and Implementation </td>
+<td> The process of putting the system into action and making it available for use by users, ensuring a smooth transition from development to operational status. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 5.1 </td>
+<td> Roll out the system in phases or all at once. </td>
+<td> Choose to implement the system gradually over different stages or introduce it all at once. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 5.2 </td>
+<td> Migrate existing books and eBook data to the system. </td>
+<td> Transfer the data of current books and eBooks to the new system. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 5.3 </td>
+<td> Test the system in the live environment. </td>
+<td> Assess the performance and functionality of the system in the actual operational setting. </td>
+</tr>
+
+
+<tr> 
+<td> 2 </td>
+<td> 6. </td>
+<td> Maintenance and Support </td>
+<td> Providing ongoing care and assistance to ensure the system's optimal performance, reliability, and availability. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 6.1 </td>
+<td> Maintain and update the system regularly. </td>
+<td> Keep the system up-to-date and in good condition through regular maintenance and updates. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 6.2 </td>
+<td> Provide technical support to address user queries. </td>
+<td> Offer assistance to users by addressing their questions and resolving any issues they may encounter with the system. </td>
+</tr>
+
+<tr> 
+<td> 3 </td>
+<td> 6.3 </td>
+<td> Monitor system performance and security. </td>
+<td> Continuously keep an eye on the system's performance and security to ensure it functions well and remains protected from potential threats. </td>
+</tr>
+
+</table>
+
+== Glossary of Terms == 
+
+<ul>
+<li> <b> Smartbooks </b> - An online platform that provides insights and statistics about the usage patterns of students in the Asia Pacific College Library. </li> 
+<li> <b> Usage patterns </b> - The behavior of students in the library, including the number of books borrowed, frequency of visits, and other metrics. </li> 
+<li> <b> Quality Checklists </b> - Lists of criteria used to ensure that the deliverables meet the required quality standards. </li> 
+</ul>
+
